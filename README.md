@@ -1,107 +1,82 @@
+<!-- Yuqori qismdagi animatsiyali banner -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=znexxx-dev&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=20" width="100%"/>
+</div>
 
-<img src="assets/matrix-banner.png" alt="Matrix Hacker Banner" width="100%" />
-
-# `zneoxx-dev`
-
-### > Developer • Problem Solver • Lifelong Learner
-
-**I turn curiosity into code, ideas into projects, and challenges into opportunities to learn.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-zneoxx--dev-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/zneoxx-dev)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=zneoxx-dev&style=for-the-badge&color=00A83B)](https://github.com/zneoxx-dev)
-
+<!-- Dinamik yoziladigan (Typing) animatsiya -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D8FF&center=true&vCenter=true&width=600&lines=Salom%2C+men+znexxx-dev!+%F0%9F%91%8B;Zamonaviy+veb-ilovalar+yarataman+%F0%9F%9A%80;Ochiq+kodli+(Open+Source)+loyihalar+ishqibozi+%F0%9F%92%BB" alt="Typing SVG" />
+  </a>
 </div>
 
 ---
 
-## `01 / ABOUT ME`
+### 👨‍💻 Men haqimda (About Me)
 
-Hey! I'm **zneoxx-dev**, a developer who enjoys programming, exploring technology, and building useful things.
+Salom! Men **znexxx-dev** — murakkab muammolarga sodda va samarali texnologik yechimlar topishni yoqtiradigan dasturchiman. Hozirda zamonaviy veb-texnologiyalar va tizim arxitekturasini chuqur o'rganish hamda amaliy loyihalar yaratish bilan bandman.
 
-I believe the best way to learn is to make things: start with an idea, break it into smaller problems, write code, test it, improve it, and share what works.
-
-- 💻 Interested in software development.
-- 🧠 I enjoy solving technical problems.
-- 🌱 Always learning new technologies.
-- 🛠️ Interested in clean code and useful tools.
-- 🤝 Open to collaboration and new ideas.
-
-## `02 / MY FOCUS`
-
-| Focus | Description |
-|---|---|
-| Build | Create useful projects |
-| Learn | Explore new technologies |
-| Improve | Write better code |
-| Share | Publish my projects |
-
-## `03 / TECHNOLOGIES`
-
-<!-- Add technologies you actually use -->
-
-![Python](https://img.shields.io/badge/Python-00FF41?style=for-the-badge&logo=python&logoColor=black)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-00FF41?style=for-the-badge&logo=javascript&logoColor=black)
-
-![HTML5](https://img.shields.io/badge/HTML5-00FF41?style=for-the-badge&logo=html5&logoColor=black)
-
-![CSS3](https://img.shields.io/badge/CSS3-00FF41?style=for-the-badge&logo=css3&logoColor=black)
-
-## `04 / FEATURED PROJECTS`
-
-<div align="center">
-
-[![Repositories](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/zneoxx-dev?tab=repositories)
-
-</div>
-
-## `05 / GITHUB ANALYTICS`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zneoxx-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zneoxx-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=zneoxx-dev&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41)](https://git.io/streak-stats)
-
-</div>
-
-## `06 / MATRIX RUNNER GAME`
-
-### 🟩 MATRIX RUNNER
-
-**Collect data. Dodge firewalls. Beat your record!**
-
-<div align="center">
-
-[![PLAY GAME](https://img.shields.io/badge/▶_PLAY_MATRIX_RUNNER-00FF41?style=for-the-badge&logoColor=black)](https://zneoxx-dev.github.io/zneoxx-dev/game/)
-
-</div>
-
-Game source: [Open Game](game/index.html)
-
-## `07 / CURRENT OBJECTIVES`
-
-- [ ] Build more projects.
-- [ ] Improve programming skills.
-- [ ] Learn new technologies.
-- [ ] Contribute to open source.
-- [ ] Become a better developer.
-
-## `08 / CONNECT`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-@zneoxx--dev-181717?style=for-the-badge&logo=github)](https://github.com/zneoxx-dev)
+- 🔭 **Hozirda ustida ishlayapman:** Yangi avlod veb-ilovalar va API xizmatlari.
+- 🌱 **O'rganayotgan texnologiyalarim:** Cloud texnologiyalar, Docker va mikroservislar.
+- 💬 **Mendan so'rashingiz mumkin:** Web Development, JavaScript/TypeScript, Python yoki shunchaki texnologiyalar haqida.
+- ⚡ **Qiziqishlarim:** Yangi texnologiyalarni sinab ko'rish, algoritmik masalalar yechish va kofe ☕.
 
 ---
 
+### 🛠️ Texnologiyalar va Vositalar (Tech Stack)
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,postgres,mongodb,git,github,docker,linux,vscode&perline=8" />
+</div>
+
+*(Eslatma: Yuqoridagi ikonkalarni o'zingiz biladigan tillarga moslab o'zgartirishingiz mumkin)*
+
+---
+
+### 📊 GitHub Statistika (GitHub Stats)
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=znexxx-dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=znexxx-dev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=znexxx-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🐍 Hissalar grafigi (Contribution Snake)
+
+<div align="center">
+  <!-- Ushbu animatsiya ishlashi uchun GitHub Actions sozlash kerak bo'ladi, ungacha standart grafik ko'rinib turadi -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=znexxx-dev&theme=tokyo-night&hide_border=true" width="100%"/>
+</div>
+
+---
+
+### 🤝 Bog'lanish (Connect with me)
+
+<div align="center">
+  <a href="https://t.me/sizning_nikingiz" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/sizning_nikingiz" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sizning.email@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/sizning_nikingiz" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Pastki qismdagi animatsiyali to'lqin -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%"/>
+</div>
 ```text
 01000011 01001111 01000100 01000101
